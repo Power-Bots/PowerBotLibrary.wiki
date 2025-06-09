@@ -1,1 +1,1 @@
-For Details on Installation go to [[Installation|Installation]]
+For Details on Installation go to [[Install|Install]]
