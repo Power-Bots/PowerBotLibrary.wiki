@@ -1,1 +1,1 @@
-Welcome to the PowerBotLibrary wiki!
+For Details on Installation go to [[Installation|Installation]]
